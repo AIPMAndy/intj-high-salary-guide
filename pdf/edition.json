@@ -1,0 +1,32 @@
+{
+  "repo": "intj-high-salary-guide",
+  "title": "INTJ 职场拿高薪攻略",
+  "date": "2026-11-13",
+  "source_commit": "cc44d4551acd6b0c978fb8650f7eb1aa810fcc00",
+  "pages": 31,
+  "sections": 19,
+  "source_files": [
+    "START-HERE.md",
+    "data/chapters.json",
+    "guides/30-day-plan.md",
+    "templates/market-research.md",
+    "templates/negotiation-card.md",
+    "templates/offer-checklist.md",
+    "templates/star-stories.md",
+    "templates/weekly-results.md",
+    "docs/sources.md",
+    "data/plan.json"
+  ],
+  "website": "https://aipmandy.github.io/intj-high-salary-guide/",
+  "bytes": 717382,
+  "sha256": "4be62e60c2146c570d08c66f63450b372b4ee6fad02d706ef967bf3558618481",
+  "pdf_path": "pdf/intj-high-salary-guide-guide.pdf",
+  "contacts": {
+    "personal_website": "https://metaver.vip/",
+    "company_website": "https://www.a6no1.cn/",
+    "wechat": "AIPMAndy",
+    "public_account": "AI 酋长 Andy"
+  },
+  "edition": "A5 · 黑白金实操系列 · PDF 2026.11",
+  "notes": "PDF编排日期不代表所有外部政策与价格的重新核验日期。源文件许可与案例标注继续适用。"
+}

@@ -1,5 +1,16 @@
 # INTJ 职场拿高薪的保姆级攻略
 
+<!-- andy-pdf-edition:start -->
+## 精美 PDF 电子书
+
+[**免费下载《INTJ 职场拿高薪攻略》**](pdf/intj-high-salary-guide-guide.pdf) · [直接下载 PDF](https://github.com/AIPMAndy/intj-high-salary-guide/raw/refs/heads/main/pdf/intj-high-salary-guide-guide.pdf)
+
+**31 页 · A5 手机阅读版 · 可点击目录 · 0.68 MB**  
+整理日期：2026-11-13。包含完整实操正文、案例、模板与原始来源；平台规则与价格沿用原资料的核查日期。
+
+**作者与服务（广告）**：AI 酋长 Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
+<!-- andy-pdf-edition:end -->
+
 > **别等公司主动给你涨薪。先看岗位值多少钱，再拿出你的成果证据。**
 >
 > 10 章攻略 · 7 天行动计划 · 6 份可复制模板 · Offer 税前年现金对比计算器。免费开源、无登录、无收费墙。
