@@ -1,0 +1,51 @@
+# INTJ 职场拿高薪的保姆级攻略
+
+> INTJ 职场拿高薪保姆级攻略：10 章 + 7 天计划 + 6 份模板 + Offer 年现金对比器｜INTJ career & salary playbook
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/intj-high-salary-guide
+- 在线地址：https://aipmandy.github.io/intj-high-salary-guide/
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-13
+
+## 这是什么
+
+免费下载《INTJ 职场拿高薪攻略》pdf/intj-high-salary-guide-guide.pdf · 直接下载 PDFhttps://github.com/AIPMAndy/intj-high-salary-guide/raw/refs/heads/main/pdf/intj-high-salary-guide-guide.pdf
+31 页 · A5 手机阅读版 · 可点击目录 · 0.68 MB  
+整理日期：2026-11-13。包含完整实操正文、案例、模板与原始来源；平台规则与价格沿用原资料的核查日期。
+
+## 主要页面
+
+- [INTJ 职场拿高薪的保姆级攻略 | AI 酋长 Andy](https://aipmandy.github.io/intj-high-salary-guide/)
+- [INTJ 职场拿高薪的保姆级攻略 | AI 酋长 Andy](https://aipmandy.github.io/intj-high-salary-guide/site/template.html)
+
+## 内容目录
+
+- 精美 PDF 电子书
+- 在线网站
+- 适合谁
+- 10章目录
+- 5分钟上手
+- 网站功能
+- 本地预览 / 修改
+- 项目结构
+- 隐私与真实案例声明
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：INTJ 职场拿高薪的保姆级攻略
+- 类型：中文开源项目 / 学习手册
+- 内容规模：10 章
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-11-13
+- 仓库：https://github.com/AIPMAndy/intj-high-salary-guide
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://aipmandy.github.io/intj-high-salary-guide/llms.txt)
