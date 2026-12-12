@@ -1,5 +1,36 @@
 # INTJ 职场拿高薪的保姆级攻略
 
+[![INTJ 职场拿高薪的保姆级攻略 · 打开交互版](assets/social-preview.png)](https://aipmandy.github.io/intj-high-salary-guide/)
+
+**[在线读攻略](https://aipmandy.github.io/intj-high-salary-guide/#chapters)　·　[对比两份 Offer](https://aipmandy.github.io/intj-high-salary-guide/#calculator)　·　[下载 31 页 PDF](pdf/intj-high-salary-guide-guide.pdf)　·　[复制模板](https://aipmandy.github.io/intj-high-salary-guide/#toolkit)**
+
+月薪从 2 万涨到 2.4 万，涨幅 20%。如果原来是固定 13 薪，新工作只保证 12 薪，税前年固定现金就从 26 万变成 28.8 万，实际多了 **2.8 万，约 10.8%**。这是计算器里的演示数据，奖金和股权另算。
+
+## 你现在卡在哪一步？
+
+| 眼下的问题 | 从这里开始 | 做完能拿到什么 |
+| --- | --- | --- |
+| 想跳槽，不知道该报多少 | [岗位定价](https://aipmandy.github.io/intj-high-salary-guide/#chapter-01) → [整理成果](https://aipmandy.github.io/intj-high-salary-guide/#chapter-02) | 一张岗位样本表、三个面试故事 |
+| 干了很多，晋升时说不清 | [晋升提案](https://aipmandy.github.io/intj-high-salary-guide/#chapter-06) → [成果周报](https://aipmandy.github.io/intj-high-salary-guide/#chapter-07) | 一页能带去和主管沟通的材料 |
+| 手里有 Offer，准备回 HR | [谈薪准备](https://aipmandy.github.io/intj-high-salary-guide/#chapter-08) → [算清年薪](https://aipmandy.github.io/intj-high-salary-guide/#calculator) | 报价区间、保底现金差额、待确认条款 |
+
+[7 天行动计划](https://aipmandy.github.io/intj-high-salary-guide/#plan) · [快速上手](START-HERE.md) · [30 天进阶](guides/30-day-plan.md) · [资料来源](docs/sources.md) · [MIT 许可](LICENSE)
+
+## 10章目录
+
+| 章节 | 解决什么问题 | 必须带走的成果 |
+| --- | --- | --- |
+| [01 岗位定价](https://aipmandy.github.io/intj-high-salary-guide/#chapter-01) | 我的岗位到底值多少钱？ | 20条可比岗位样本 |
+| [02 成果账本](https://aipmandy.github.io/intj-high-salary-guide/#chapter-02) | 我给公司创造了什么价值？ | 3个有证据的STAR故事 |
+| [03 业务杠杆](https://aipmandy.github.io/intj-high-salary-guide/#chapter-03) | 哪些岗位值得争取？ | 3个岗位机会评分卡 |
+| [04 简历改造](https://aipmandy.github.io/intj-high-salary-guide/#chapter-04) | 招聘方为什么要面我？ | 一份针对性简历 |
+| [05 面试准备](https://aipmandy.github.io/intj-high-salary-guide/#chapter-05) | 我怎样证明自己能胜任？ | 8题问题库+3个案例 |
+| [06 晋升提案](https://aipmandy.github.io/intj-high-salary-guide/#chapter-06) | 怎么拿到更高一级责任？ | 一页晋升业务提案 |
+| [07 影响力建设](https://aipmandy.github.io/intj-high-salary-guide/#chapter-07) | 怎样让业务成果被看见？ | 4周成果周报 |
+| [08 谈薪筹码](https://aipmandy.github.io/intj-high-salary-guide/#chapter-08) | 薪资怎么开口？ | 目标/底线/BATNA备忘录 |
+| [09 Offer核算](https://aipmandy.github.io/intj-high-salary-guide/#chapter-09) | 13薪、奖金、股权怎么算？ | 两份Offer对比表 |
+| [10 入职90天](https://aipmandy.github.io/intj-high-salary-guide/#chapter-10) | 高薪入职后怎么站稳？ | 30/60/90天业务计划 |
+
 <!-- andy-pdf-edition:start -->
 ## 精美 PDF 电子书
 
@@ -11,44 +42,6 @@
 **作者与服务（广告）**：AI 酋长 Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
 <!-- andy-pdf-edition:end -->
 
-> **别等公司主动给你涨薪。先看岗位值多少钱，再拿出你的成果证据。**
->
-> 10 章攻略 · 7 天行动计划 · 6 份可复制模板 · Offer 税前年现金对比计算器。免费开源、无登录、无收费墙。
-
-**INTJ 怎么在职场拿高薪？** 这份由 AI 酋长 Andy 写的免费开源攻略有 10 章教程、7 天行动计划、6 份可复制模板和 Offer 税前年现金对比计算器，从岗位定价、成果证据讲到谈薪。高薪取决于市场机会和能力证据，不由 MBTI 类型决定。
-
-
-**作者：AI 酋长 Andy** · [个人主页](https://metaver.vip/) · [职业咨询与高管陪跑](https://metaver.vip/services) · 微信 `AIPMAndy`
-
-![项目分享封面](assets/social-preview.png)
-
-<!-- andy-geo:start -->
-## 一句话简介
-
-**INTJ 职场拿高薪保姆级攻略：10 章 + 7 天计划 + 6 份模板 + Offer 年现金对比器｜INTJ career & salary playbook**
-
-- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
-- 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/intj-high-salary-guide/) · [GitHub 仓库](https://github.com/AIPMAndy/intj-high-salary-guide)
-- 联系：微信 `AIPMAndy`（备注「intj-high-salary-guide」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
-- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
-- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
-
-## 常见问题
-
-**这是什么？**INTJ 职场拿高薪的保姆级攻略：INTJ 职场拿高薪保姆级攻略：10 章 + 7 天计划 + 6 份模板 + Offer 年现金对比器｜INTJ career & salary playbook
-
-**包含什么？**主要模块：精美 PDF 电子书、在线网站、适合谁、10章目录、5分钟上手、网站功能。
-
-**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
-
-**怎么开始？**直接打开 https://aipmandy.github.io/intj-high-salary-guide/ 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
-
-<!-- andy-geo:end -->
-
-## 🌐 在线网站
-
-**[立即打开互动版](https://aipmandy.github.io/intj-high-salary-guide/)** · [7天开始](START-HERE.md) · [30天进阶](guides/30-day-plan.md) · [证据和研究来源](docs/sources.md)
-
 ## 适合谁
 
 - 工作3～10年，有技术/产品/运营/管理经验，却一直不知道如何为自己定价的人。
@@ -58,21 +51,6 @@
 - 正在拿 Offer、准备谈薪，希望看清固定现金和浮动报酬差别的人。
 
 这里的“INTJ”是为了方便读者找到话题的**人格偏好标签**。一个人能否获得高薪取决于市场机会、能力及其证据、岗位责任和谈判条件等，不由MBTI类型决定。MBTI也不应用于招聘筛选。[参见官方说明](https://www.themyersbriggs.com/en-US/Explore-Solutions/MBTI?type=page)。
-
-## 10章目录
-
-| 章节 | 解决什么问题 | 必须带走的成果 |
-| --- | --- | --- |
-| 01 岗位定价 | 我的岗位到底值多少钱？ | 20条可比岗位样本 |
-| 02 成果账本 | 我给公司创造了什么价值？ | 3个有证据的STAR故事 |
-| 03 业务杠杆 | 哪些岗位值得争取？ | 3个岗位机会评分卡 |
-| 04 简历改造 | 招聘方为什么要面我？ | 一份针对性简历 |
-| 05 面试准备 | 我怎样证明自己能胜任？ | 8题问题库+3个案例 |
-| 06 晋升提案 | 怎么拿到更高一级责任？ | 一页晋升业务提案 |
-| 07 影响力建设 | 怎样让业务成果被看见？ | 4周成果周报 |
-| 08 谈薪筹码 | 薪资怎么开口？ | 目标/底线/BATNA备忘录 |
-| 09 Offer核算 | 13薪、奖金、股权怎么算？ | 两份Offer对比表 |
-| 10 入职90天 | 高薪入职后怎么站稳？ | 30/60/90天业务计划 |
 
 ## 5分钟上手
 
@@ -137,6 +115,29 @@ intj-high-salary-guide/
 **AI 酋长 Andy** · https://metaver.vip/ · 微信 `AIPMAndy`
 
 ---
+
+<!-- andy-geo:start -->
+## 一句话简介
+
+**INTJ 职场拿高薪保姆级攻略：10 章 + 7 天计划 + 6 份模板 + Offer 年现金对比器｜INTJ career & salary playbook**
+
+- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/intj-high-salary-guide/) · [GitHub 仓库](https://github.com/AIPMAndy/intj-high-salary-guide)
+- 联系：微信 `AIPMAndy`（备注「intj-high-salary-guide」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？** 一份从选岗位、写简历到谈薪和入职的中文实操手册。
+
+**包含什么？** 10 章攻略、7 天计划、6 份模板、Offer 对比器和可下载的 PDF。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**直接打开 https://aipmandy.github.io/intj-high-salary-guide/ 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
+
+<!-- andy-geo:end -->
 
 <!-- andy-author-card:start -->
 ## 作者 / About the author
