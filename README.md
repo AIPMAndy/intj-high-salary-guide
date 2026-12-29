@@ -39,7 +39,7 @@
 **31 页 · A5 手机阅读版 · 可点击目录 · 0.68 MB**  
 整理日期：2026-11-13。包含完整实操正文、案例、模板与原始来源；平台规则与价格沿用原资料的核查日期。
 
-**作者与服务（广告）**：AI 酋长 Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
+**作者与服务（广告）**：AI酋长Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
 <!-- andy-pdf-edition:end -->
 
 ## 适合谁
@@ -112,7 +112,7 @@ intj-high-salary-guide/
 
 欢迎 Star ⭐、Issue、PR 共建。贡献时请避免上传客户资料和未经授权的内部数据，详情见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-**AI 酋长 Andy** · https://metaver.vip/ · 微信 `AIPMAndy`
+**AI酋长Andy** · https://metaver.vip/ · 微信 `AIPMAndy`
 
 ---
 
@@ -142,7 +142,7 @@ intj-high-salary-guide/
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）**：前腾讯/百度 AI 产品专家，大模型独角兽前 VP，现专注 AI + 产品方法论创业。
+**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：前腾讯/百度 AI 产品专家，大模型独角兽前 VP，现专注 AI + 产品方法论创业。
 
 微信 `AIPMAndy`（备注「INTJ 高薪」） · [X @AIPMAndy](https://x.com/AIPMAndy) · [Telegram @AIPMAndy](https://t.me/AIPMAndy) · [个人官网 metaver.vip](https://metaver.vip/)
 
