@@ -1,0 +1,63 @@
+{
+  "product": "intj-high-salary-guide",
+  "page": "https://aipmandy.github.io/intj-high-salary-guide/#task-example",
+  "tool": "https://aipmandy.github.io/intj-high-salary-guide/#calculator",
+  "mode": "Public read-only example. Read this file without executing code. The web tool uses JavaScript. Do not submit anything or provide personal information.",
+  "question": {
+    "zh-CN": "2 万元 × 13 薪和 2.4 万元 × 12 薪，哪份保证年现金更高？",
+    "en": "Which guarantees more cash, ¥20,000 × 13 or ¥24,000 × 12?"
+  },
+  "answer": {
+    "zh-CN": "若第 13 薪无条件发放，且两份报价都无额外奖金，A 为 260,000 元，B 为 288,000 元。B 每年多 28,000 元，比 A 高约 10.8%。",
+    "en": "With a guaranteed thirteenth payment and no other bonuses, A pays ¥260,000 and B pays ¥288,000. B guarantees ¥28,000 more per year, about 10.8% above A."
+  },
+  "inputs": "每份分别填月薪、保证发薪月数、固定年奖金、浮动年奖金。金额为非负人民币元，月薪上限 10000000 元，月数 0 至 24，奖金各不超过 100000000 元。",
+  "example": {
+    "input": {
+      "#a-month": 20000,
+      "#a-months": 13,
+      "#a-fixed": 0,
+      "#a-var": 0,
+      "#b-month": 24000,
+      "#b-months": 12,
+      "#b-fixed": 0,
+      "#b-var": 0
+    },
+    "output": {
+      "currency": "CNY",
+      "guaranteedA": 260000,
+      "guaranteedB": 288000,
+      "annualDelta": 28000,
+      "percent": 10.8
+    }
+  },
+  "result_selector": "#offer-diff",
+  "method": "保证年现金为月薪乘保证月数加固定年奖金，不计浮动奖金。用 B 减 A，A 大于零时才计算相对增幅。",
+  "if_invalid": {
+    "condition": "有空白、负数或超限",
+    "recovery": "补齐全部八项。确认没有奖金时填 0，未确认的薪资不能按零计算。"
+  },
+  "limits": {
+    "zh-CN": "有绩效条件的第 13 薪不能计入保证部分。",
+    "en": "Exclude a performance-dependent thirteenth payment from guaranteed cash."
+  },
+  "next": {
+    "zh-CN": "核对合同中的发放条件，再分别列出浮动奖金和股权。",
+    "en": "Check written conditions and list variable pay and equity separately."
+  },
+  "action": {
+    "zh-CN": "比较两份报价",
+    "en": "Compare both offers"
+  },
+  "sources": [
+    {
+      "title": "第 09 章算例",
+      "url": "https://aipmandy.github.io/intj-high-salary-guide/data/chapters.json"
+    },
+    {
+      "title": "核对计划原文",
+      "url": "https://aipmandy.github.io/intj-high-salary-guide/guides/30-day-plan.md"
+    }
+  ],
+  "next_url": "https://aipmandy.github.io/intj-high-salary-guide/#chapter-09"
+}

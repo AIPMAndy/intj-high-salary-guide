@@ -9,16 +9,27 @@
 - 语言：中文（zh-CN）
 - 最近更新：2026-11-13
 
+## 2 万元 × 13 薪和 2.4 万元 × 12 薪，哪份保证年现金更高？
+
+若第 13 薪无条件发放，且两份报价都无额外奖金，A 为 260,000 元，B 为 288,000 元。B 每年多 28,000 元，比 A 高约 10.8%。 有绩效条件的第 13 薪不能计入保证部分。
+
+- [任务示例 JSON](https://aipmandy.github.io/intj-high-salary-guide/agent-task.json) 可直接读取，无需登录、提交信息或执行脚本。
+- [页面简答](https://aipmandy.github.io/intj-high-salary-guide/#task-example) 与 [比较两份报价](https://aipmandy.github.io/intj-high-salary-guide/#calculator)。互动工具需启用 JavaScript。
+- 每份分别填月薪、保证发薪月数、固定年奖金、浮动年奖金。金额为非负人民币元，月薪上限 10000000 元，月数 0 至 24，奖金各不超过 100000000 元。保证年现金为月薪乘保证月数加固定年奖金，不计浮动奖金。用 B 减 A，A 大于零时才计算相对增幅。
+- 若遇到有空白、负数或超限，补齐全部八项。确认没有奖金时填 0，未确认的薪资不能按零计算。
+- 核对合同中的发放条件，再分别列出浮动奖金和股权。
+- [查看第 09 章](https://aipmandy.github.io/intj-high-salary-guide/#chapter-09)
+- [第 09 章算例](https://aipmandy.github.io/intj-high-salary-guide/data/chapters.json) · [核对计划原文](https://aipmandy.github.io/intj-high-salary-guide/guides/30-day-plan.md)
+
 ## 这是什么
 
-免费下载《INTJ 职场拿高薪攻略》pdf/intj-high-salary-guide-guide.pdf · 直接下载 PDFhttps://github.com/AIPMAndy/intj-high-salary-guide/raw/refs/heads/main/pdf/intj-high-salary-guide-guide.pdf
+[下载《INTJ 职场拿高薪攻略》（PDF）](https://aipmandy.github.io/intj-high-salary-guide/pdf/intj-high-salary-guide-guide.pdf)
 31 页 · A5 手机阅读版 · 可点击目录 · 0.68 MB  
 整理日期：2026-11-13。包含完整实操正文、案例、模板与原始来源；平台规则与价格沿用原资料的核查日期。
 
 ## 主要页面
 
 - [INTJ 职场拿高薪的保姆级攻略 | AI酋长Andy](https://aipmandy.github.io/intj-high-salary-guide/)
-- [INTJ 职场拿高薪的保姆级攻略 | AI酋长Andy](https://aipmandy.github.io/intj-high-salary-guide/site/template.html)
 
 ## 内容目录
 

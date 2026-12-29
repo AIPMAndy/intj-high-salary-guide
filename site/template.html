@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
+<meta name="robots" content="noindex,follow" data-template-only>
 <meta name="description" content="用岗位定价表、晋升证据单和报价核查表准备薪酬谈判。INTJ 职场加薪指南含 10 章攻略、7 天任务、6 份模板和 Offer 现金对比工具。">
 <meta name="theme-color" content="#f2f6fc">
 <meta property="og:title" content="INTJ 职场加薪指南｜跳槽、晋升与 Offer 谈判 · Andy">
@@ -118,8 +119,79 @@ html{scroll-padding-top:86px}
 
 
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+/* A single fold-out exercise uses the palette and grid of this guide. */
+#practice-note{display:block;width:100%;max-width:none;box-sizing:border-box;margin:0 auto;padding:0 max(5.5%,calc((100% - var(--reading))/2));color:var(--pen);background:var(--sheet);font:inherit;font-size:16px;line-height:1.55;letter-spacing:normal;border:0;border-top:1px solid var(--rule);box-shadow:none;scroll-margin-top:86px;border-radius:0;overflow-wrap:anywhere}
+#practice-note[hidden],#practice-note [hidden]{display:none}
+#practice-note :is(svg,button,input,textarea,select){box-sizing:border-box}
+#practice-note summary{display:flex;gap:16px;align-items:center;margin:0;padding:19px 0;font-size:16px;color:var(--pen);cursor:pointer;list-style:none;background:none;text-align:left;min-height:48px}
+#practice-note summary::-webkit-details-marker{display:none}
+#practice-note svg{flex:none;color:var(--spot)}
+#practice-note summary>span{min-width:0}
+#practice-note summary strong{display:block;font-size:clamp(17px,1.45vw,21px);font-weight:680;letter-spacing:-.018em;color:var(--pen);line-height:1.35}
+#practice-note summary small{display:block;margin-top:4px;font-size:14px;line-height:1.45;color:var(--soft)}
+#practice-note .practice-toggle{margin-left:auto;color:var(--spot);font:400 27px/1 system-ui;flex:none;width:34px;text-align:center}
+#practice-note .practice-toggle:after{content:"+"}
+#practice-note[open] .practice-toggle:after{content:"−"}
+#practice-note summary:hover strong,#practice-note a:hover{text-decoration:underline;text-underline-offset:4px}
+#practice-note .practice-grid,#practice-note .practice-request{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,5vw,64px);padding:10px 0}
+#practice-note .practice-fields,#practice-note .practice-request>div{min-width:0}
+#practice-note p{color:var(--soft);margin:10px 0 0;font-size:14px;line-height:1.6;letter-spacing:0;max-width:none}
+#practice-note #practice-arrival{border-left:3px solid var(--spot);padding:6px 12px;margin:0 0 16px;color:var(--pen)}
+#practice-note label{display:block;font-size:15px;font-weight:620;color:var(--pen);margin:0 0 7px;line-height:1.55}
+#practice-note textarea+label{margin-top:17px}
+#practice-note :is(textarea,select){display:block;background:var(--sheet);border:1px solid var(--soft);font:inherit;font-size:16px;line-height:1.45;min-height:46px;padding:11px 13px;border-radius:7px;width:100%;max-width:100%;min-width:0;color:var(--pen);resize:vertical;margin:0;scroll-margin-block:104px}
+#practice-note option{color:var(--pen);background:var(--sheet)}
+#practice-note :is(textarea,select)[aria-invalid=true]{box-shadow:0 0 0 2px var(--spot)}
+#practice-note :is(button,select,a,summary,textarea):focus-visible{outline:3px solid var(--spot);outline-offset:4px}
+#practice-note .practice-output{display:flex;flex-direction:column;min-width:0;align-self:stretch;padding:clamp(18px,2.2vw,32px);background:color-mix(in srgb,var(--spot) 6%,var(--sheet));color:var(--pen);border:1px solid var(--rule);border-top:3px solid var(--spot);border-radius:3px 3px 10px 10px}
+#practice-note .practice-stamp{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding-bottom:13px;border-bottom:1px dashed var(--rule);color:var(--spot);font-size:15px;font-weight:660;line-height:1.4}
+#practice-note #note-state{flex:0 1 auto;text-align:end;min-width:64px;font-size:13px;color:var(--soft);font-weight:500}
+#practice-note #note-preview{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--pen);font-size:17px;line-height:1.65;margin:18px 0 22px;text-align:start;flex:1}
+#practice-note .practice-actions,#practice-note .practice-share{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+#practice-note :is(button,a){display:inline-flex;align-items:center;gap:8px;justify-content:center;min-height:46px;color:var(--spot);border:1px solid currentColor;font:inherit;font-size:15px;font-weight:630;border-radius:7px;line-height:1.35;cursor:pointer;padding:10px 17px;white-space:normal;max-width:100%;width:auto;margin:0;text-decoration:none;background:transparent;box-shadow:none;transform:none}
+#practice-note :is(#note-copy,#note-pitch){color:var(--on-spot);background:var(--spot);border-color:var(--spot)}
+#practice-note :is(a,#note-share){border:0;padding-inline:0;text-decoration:underline;text-underline-offset:4px}
+#practice-note .practice-share{gap:6px 22px;margin:0 0 8px}
+#practice-note .practice-share p{margin:0}
+#practice-note [role=status]{min-height:1.6em;font-size:15px;margin:2px 0 0;color:var(--pen);font-weight:520}
+#practice-note #note-consult{border:0;border-top:1px solid var(--rule);box-shadow:none;border-radius:0;background:transparent;overflow:visible;padding:0;margin:0}
+#practice-note #note-consult summary{color:var(--soft);font-size:15px;font-weight:580;padding:16px 0;justify-content:space-between}
+#practice-note #note-consult summary:after{content:"+";color:var(--spot);font-size:21px}
+#practice-note #note-consult[open] summary:after{content:"−"}
+#practice-note #note-scope{font-size:17px;color:var(--pen);margin-top:0}
+#practice-note #note-boundary{margin-bottom:14px}
+#practice-note #note-response{margin:10px 0 18px}
+@media(max-width:760px){
+ #practice-note{padding-inline:18px}
+ #practice-note .practice-grid,#practice-note .practice-request{grid-template-columns:minmax(0,1fr);gap:18px}
+ #practice-note summary{gap:11px;padding-block:16px}
+ #practice-note summary strong{font-size:16px}
+ #practice-note .practice-toggle{width:22px}
+ #practice-note .practice-actions button{padding:10px 13px;flex:1 0 auto}
+ #practice-note .practice-share{padding-bottom:12px;gap:0}
+ #practice-note #note-preview{font-size:16px}
+}
+@media(pointer:coarse){#practice-note button{min-height:48px}}
+@media print{#practice-note :is(button,.practice-share,#note-consult,.practice-fields,[role=status],summary){display:none}#practice-note .practice-grid{display:block}}
+
+@media(scripting:none){#practice-note{display:none}}
+
+#practice-note .practice-output{border-radius:0;border-left:4px solid var(--pen);border-top:0}
+
+/* Worked example. Keep the answer and citations readable without JavaScript. */
+#task-example{background:var(--sheet);color:var(--pen);font:normal 16px/1.65 "Avenir Next","PingFang SC","Helvetica Neue",Arial,sans-serif;padding:clamp(24px,3vw,44px) 0;scroll-margin-top:84px;border-bottom:1px solid var(--rule);text-align:left;overflow-wrap:anywhere}
+#task-example .answer-inner{width:min(var(--reading),89%);margin-inline:auto;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(18px,4vw,60px);align-items:start}
+#task-example h2{font-family:inherit;font-weight:650;font-size:clamp(1.18rem,2vw,1.5rem);line-height:1.4;color:inherit;letter-spacing:normal;margin:0;text-wrap:pretty}
+#task-example p{margin:9px 0 0;max-width:75ch;line-height:1.65;font-size:1rem;color:inherit}
+#task-example .answer-extra{font-size:0.94rem;color:var(--soft)}
+#task-example .answer-links{display:flex;align-items:center;gap:0 1.1rem;flex-wrap:wrap}
+#task-example a{color:var(--spot);display:inline-flex;align-items:center;min-height:44px;padding:0;line-height:1.5;font-size:0.94rem;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+#task-example a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+#task-example .answer-links strong{display:block;width:100%;font-size:.83rem;margin:0}
+@media(max-width:750px){#task-example .answer-inner{grid-template-columns:1fr;gap:10px}#task-example .answer-links{border-top:1px solid var(--rule);padding-top:14px}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI酋长Andy","alternateName":"AIPMAndy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy/AIPMAndy","https://x.com/AIPMAndy"],"jobTitle":"AI 产品与内容创作者"},{"@type":"WebSite","@id":"https://aipmandy.github.io/intj-high-salary-guide/#website","name":"INTJ 职场拿高薪的保姆级攻略 | AI酋长Andy","url":"https://aipmandy.github.io/intj-high-salary-guide/","inLanguage":"zh-CN","publisher":{"@id":"https://metaver.vip/#person"}},{"@type":"WebPage","@id":"https://aipmandy.github.io/intj-high-salary-guide/#webpage","name":"INTJ 职场拿高薪的保姆级攻略 | AI酋长Andy","url":"https://aipmandy.github.io/intj-high-salary-guide/","description":"INTJ职场拿高薪保姆级攻略：10章实战路线、7天行动计划、20条岗位定价方法、简历与谈薪模板、税前Offer对比计算器。AI酋长Andy免费开源。","inLanguage":"zh-CN","isPartOf":{"@id":"https://aipmandy.github.io/intj-high-salary-guide/#website"},"author":{"@id":"https://metaver.vip/#person"}}]}</script><link rel="alternate" type="text/plain" href="https://aipmandy.github.io/intj-high-salary-guide/llms.txt" title="llms.txt">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI酋长Andy","alternateName":"AIPMAndy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy/AIPMAndy","https://x.com/AIPMAndy"],"jobTitle":"AI 产品与内容创作者"},{"@type":"WebSite","@id":"https://aipmandy.github.io/intj-high-salary-guide/#website","name":"INTJ 职场拿高薪的保姆级攻略 | AI酋长Andy","url":"https://aipmandy.github.io/intj-high-salary-guide/","inLanguage":"zh-CN","publisher":{"@id":"https://metaver.vip/#person"}},{"@type":"WebPage","@id":"https://aipmandy.github.io/intj-high-salary-guide/#webpage","name":"INTJ 职场拿高薪的保姆级攻略 | AI酋长Andy","url":"https://aipmandy.github.io/intj-high-salary-guide/","description":"用岗位定价表、晋升证据单和报价核查表准备薪酬谈判。INTJ 职场加薪指南含 10 章攻略、7 天任务、6 份模板和 Offer 现金对比工具。","inLanguage":"zh-CN","isPartOf":{"@id":"https://aipmandy.github.io/intj-high-salary-guide/#website"},"author":{"@id":"https://metaver.vip/#person"}}]}</script><link rel="alternate" type="text/plain" href="https://aipmandy.github.io/intj-high-salary-guide/llms.txt" title="llms.txt">
 <style>
 /* The navigation, working example and contact strip also run from disk. */
 :root{--sheet:#f2f6fc;--pen:#132746;--soft:#435673;--spot:#b13b0a;--on-spot:#ffffff;--rule:color-mix(in srgb,var(--pen) 18%,transparent);--reading:1120px}
@@ -331,6 +403,62 @@ body .return-link{width:46px;height:46px;display:grid;place-items:center;positio
 </div></header>
 <main id="main">
 <section id="lead" tabindex="-1"><div class="bound dossier-top"><div class="opener"><p class="rubric" data-en="INTJ  /  COMPENSATION">INTJ  /  薪酬策略</p><h1><span data-en="For a raise, ">想涨薪，</span><span class="tint" data-en="bring evidence.">先备好证据。</span></h1></div><div class="choices" role="group" aria-label="选择你的目标" data-label-en="Choose your goal"><button type="button" class="btn-choice" data-choice="jump" aria-pressed="true" ><span data-en="Switch jobs">跳槽涨薪</span></button><button type="button" class="btn-choice" data-choice="promote" aria-pressed="false" ><span data-en="Promotion">内部晋升</span></button><button type="button" class="btn-choice" data-choice="negotiate" aria-pressed="false" ><span data-en="Negotiate">谈 Offer</span></button></div><div class="folio"><div aria-live="polite"><div class="dossier" data-panel ><div class="file"><div class="mono">01 &nbsp; / &nbsp; INTJ</div><h2 data-en="Market scan">岗位定价表</h2><p class="short" data-en="Find 20 local vacancies at the same level. Mark recurring requirements.">选 20 条同城同级的岗位，标出反复出现的要求。</p><p class="fields" data-en="Role / local sample / base pay / evidence">目标岗位 / 同城样本 / 固定薪酬 / 我的证据</p></div><svg class="stacked" aria-hidden="true" viewBox="0 0 212 194" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13 124l93-48 94 48v9l-94 49-93-49Z" fill="#1e345d" stroke="#172d51"/><path d="M13 124l93-48 94 48-94 49Z" fill="#a3b6d2" stroke="#172d51"/><path d="M13 90l93-48 94 48v9l-94 49-93-49Z" fill="#b4c1d9" stroke="#172d51"/><path d="M13 90l93-48 94 48-94 49Z" fill="#f0f4fa" stroke="#172d51"/><path d="M13 56l93-48 94 48v9l-94 49-93-49Z" fill="#e85b23" stroke="#172d51"/><path d="M13 56l93-48 94 48-94 49Z" fill="#ff8651" stroke="#172d51"/><g transform="translate(79 50) scale(2.3 1.1)" stroke="#192e4e" stroke-width="2.5"><path d="M9 5h12v12M21 5 6 20M15 20H3V8"/></g></svg></div><div class="dossier" data-panel hidden><div class="file"><div class="mono">02 &nbsp; / &nbsp; INTJ</div><h2 data-en="Promotion case">晋升证据单</h2><p class="short" data-en="Confirm the next level with your manager. Add one outcome you owned.">约主管确认下一级的标准，再列出一项你独立交付的结果。</p><p class="fields" data-en="Level / criteria / result / reviewer">目标职级 / 评估标准 / 项目结果 / 核验人</p></div><svg class="stacked" aria-hidden="true" viewBox="0 0 212 194" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13 124l93-48 94 48v9l-94 49-93-49Z" fill="#1e345d" stroke="#172d51"/><path d="M13 124l93-48 94 48-94 49Z" fill="#a3b6d2" stroke="#172d51"/><path d="M13 90l93-48 94 48v9l-94 49-93-49Z" fill="#b4c1d9" stroke="#172d51"/><path d="M13 90l93-48 94 48-94 49Z" fill="#f0f4fa" stroke="#172d51"/><path d="M13 56l93-48 94 48v9l-94 49-93-49Z" fill="#e85b23" stroke="#172d51"/><path d="M13 56l93-48 94 48-94 49Z" fill="#ff8651" stroke="#172d51"/><g transform="translate(79 50) scale(2.3 1.1)" stroke="#192e4e" stroke-width="2.5"><path d="M3 19h6v-5h6V9h6M3 10l7-7m-6 0h6v6"/></g></svg></div><div class="dossier" data-panel hidden><div class="file"><div class="mono">03 &nbsp; / &nbsp; INTJ</div><h2 data-en="Offer review">报价核查表</h2><p class="short" data-en="Separate guaranteed pay from bonuses. Turn unclear terms into questions.">区分年固定收入与浮动奖金，把待确认的条款写成问题。</p><p class="fields" data-en="Base / conditions / costs / open questions">保底年薪 / 兑现条件 / 额外成本 / 待确认项</p></div><svg class="stacked" aria-hidden="true" viewBox="0 0 212 194" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13 124l93-48 94 48v9l-94 49-93-49Z" fill="#1e345d" stroke="#172d51"/><path d="M13 124l93-48 94 48-94 49Z" fill="#a3b6d2" stroke="#172d51"/><path d="M13 90l93-48 94 48v9l-94 49-93-49Z" fill="#b4c1d9" stroke="#172d51"/><path d="M13 90l93-48 94 48-94 49Z" fill="#f0f4fa" stroke="#172d51"/><path d="M13 56l93-48 94 48v9l-94 49-93-49Z" fill="#e85b23" stroke="#172d51"/><path d="M13 56l93-48 94 48-94 49Z" fill="#ff8651" stroke="#172d51"/><g transform="translate(79 50) scale(2.3 1.1)" stroke="#192e4e" stroke-width="2.5"><path d="M3 6h18v13H3zM3 11h18M7 15h3"/></g></svg></div></div><div class="action-panel"><a class="pill-go" href="#route" id="apply-route"><span data-en="Open this plan">查看这条路线</span><svg aria-hidden="true" class="next-arrow" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><button class="under" type="button" id="copy-brief"><span data-en="Copy headings">复制空白表头</span></button></div></div><div class="links-row"><a class="under" href="#chapters" ><span data-en="10 chapters ↘">10 章攻略 ↘</span></a><a class="under" href="#plan" ><span data-en="7-day plan ↘">7 天行动 ↘</span></a><a class="under" href="#calculator" ><span data-en="Compare pay ↘">比较 Offer ↘</span></a><a class="under" href="#toolkit" ><span data-en="6 templates ↘">6 份模板 ↘</span></a><a class="under" href="pdf/intj-high-salary-guide-guide.pdf" download><span data-en="PDF · Chinese ↓">下载 PDF ↓</span></a></div></div></section>
+<details id="practice-note" class="bound">
+  <summary id="practice-open" aria-controls="practice-body">
+    <svg width="27" height="27" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7M7 8h3M7 12h2m3 3 1-4 7-7a2 2 0 0 1 3 3l-7 7z"/></svg>
+    <span><strong id="practice-label" data-en="Role pricing note · Draft your own">写一份岗位定价笔记</strong><small id="practice-hint" data-en="Match your evidence to the role">把岗位要求和具体证据放在一起</small></span>
+    <span class="practice-toggle" aria-hidden="true"></span>
+  </summary>
+  <div id="practice-body">
+    <p id="practice-arrival" hidden></p>
+    <div class="practice-grid">
+      <div class="practice-fields">
+        <label for="note-left" id="note-left-label"></label>
+        <textarea id="note-left" maxlength="240" rows="2" autocomplete="off" aria-describedby="practice-privacy practice-feedback" required></textarea>
+        <label for="note-right" id="note-right-label"></label>
+        <textarea id="note-right" maxlength="240" rows="2" autocomplete="off" aria-describedby="practice-privacy practice-feedback" required></textarea>
+        <p id="practice-privacy" data-en="These drafts stay in this tab until you reload. Leave out names and confidential details.">草稿只在当前页保留，刷新后清空。请省略姓名和机密信息。</p>
+      </div>
+      <div class="practice-output">
+        <div class="practice-stamp"><span id="note-title"></span><span id="note-state"></span></div>
+        <p id="note-preview" dir="auto"></p>
+        <div class="practice-actions">
+          <button id="note-copy" type="button" data-en="Copy draft">复制成稿</button>
+          <button id="note-save" type="button" data-en="Save .txt">下载文本</button>
+        </div>
+      </div>
+    </div>
+    <p id="practice-feedback" role="status"></p>
+    <div class="practice-share">
+      <button id="note-share" type="button"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="m9 15 6-6m-8 2-3 3a4.3 4.3 0 0 0 6 6l3-3m-2-10 3-3a4.3 4.3 0 0 1 6 6l-3 3"/></svg><span data-en="Copy blank exercise link">复制空白练习链接</span></button>
+      <p data-en="Only the topic and language travel with the link.">对方只会看到练习主题和语言，不会收到你的内容或金额。</p>
+    </div>
+    <details id="note-consult">
+      <summary id="note-consult-title"></summary>
+      <div class="practice-request">
+        <div>
+          <p id="note-scope"></p>
+          <p data-en="Optional paid service. Confirm scope, fee, timing and language with the mentor first. No outcomes are guaranteed.">自愿付费，服务范围、费用、时间和语言需与导师确认，不承诺结果。</p>
+          <a id="note-service" rel="noopener noreferrer" target="_blank" data-en="See coaching details in Chinese ↗">查看官网服务说明 ↗</a>
+        </div>
+        <div>
+          <label for="note-question" data-en="One question for the mentor">想请导师帮你判断什么？</label>
+          <textarea id="note-question" rows="2" maxlength="220" autocomplete="off" aria-describedby="note-boundary note-response"></textarea>
+          <label for="note-window" data-en="When would you like feedback?">希望何时收到建议？</label>
+          <select id="note-window" aria-describedby="note-response">
+            <option value="" data-en="Select a timeframe">请选择</option><option value="week" data-en="This week">本周</option><option value="month" data-en="This month">本月</option><option value="flex" data-en="Flexible">时间可商量</option>
+          </select>
+          <p id="note-boundary" data-en="Copy your question and timeframe only. Send it yourself to AIPMAndy on WeChat if you wish. Nothing is sent here.">只复制咨询问题和期望时间，不附练习内容。需要时请自行在微信发给 AIPMAndy。</p>
+          <div class="practice-actions">
+            <button type="button" id="note-pitch" data-en="Copy inquiry">复制咨询提纲</button>
+            <button type="button" id="note-id" data-en="Copy WeChat ID">复制微信号</button>
+          </div>
+          <p id="note-response" role="status"></p>
+        </div>
+      </div>
+    </details>
+  </div>
+</details>
 <aside id="support" aria-label="联系与项目" data-label-en="Author and project"><div class="bound">
  <div class="address"><a href="https://metaver.vip/services"><span data-en="Ask Andy">咨询 Andy</span></a><span><span data-en="WeChat">微信</span> AIPMAndy</span><button id="copy-handle" type="button"><span data-en="Copy ID">复制微信号</span></button></div>
  <div class="contacts">
@@ -340,6 +468,24 @@ body .return-link{width:46px;height:46px;display:grid;place-items:center;positio
  </div>
  <small class="en-hint" id="en-hint" lang="en" hidden>Longer readings, original exercises and downloads are in Chinese.</small>
 </div></aside>
+<section id="task-example" itemscope itemtype="https://schema.org/Question" aria-labelledby="task-question">
+<div class="answer-inner"><div>
+<h2 id="task-question" itemprop="name" data-en="Which guarantees more cash, ¥20,000 × 13 or ¥24,000 × 12?">2 万元 × 13 薪和 2.4 万元 × 12 薪，哪份保证年现金更高？</h2>
+<div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+<p itemprop="text" data-en="With a guaranteed thirteenth payment and no other bonuses, A pays ¥260,000 and B pays ¥288,000. B guarantees ¥28,000 more per year, about 10.8% above A.">若第 13 薪无条件发放，且两份报价都无额外奖金，A 为 260,000 元，B 为 288,000 元。B 每年多 28,000 元，比 A 高约 10.8%。</p>
+<p class="answer-extra" data-en="Exclude a performance-dependent thirteenth payment from guaranteed cash.">有绩效条件的第 13 薪不能计入保证部分。</p>
+<p class="answer-extra" data-en="Check written conditions and list variable pay and equity separately.">核对合同中的发放条件，再分别列出浮动奖金和股权。</p>
+</div>
+<a href="#calculator" data-en="Compare both offers">比较两份报价</a>
+<noscript><p class="answer-extra">互动工具需开启 JavaScript，也可直接按示例和来源核对结果。</p></noscript>
+</div><div class="answer-links">
+<strong  data-en="Verify the example">核对示例</strong>
+<a href="#chapter-09" data-en="Go to chapter 09">查看第 09 章</a>
+<a itemprop="citation" href="data/chapters.json" data-en="Source data (JSON)">第 09 章算例</a>
+<a itemprop="citation" href="guides/30-day-plan.md" data-en="Markdown (中文)">核对计划原文</a>
+<a href="llms.txt" data-en="AI guide">AI 导读</a>
+<a href="agent-task.json" type="application/json" lang="en">For Agent · JSON</a>
+</div></div></section>
 <dialog id="manual" aria-labelledby="manual-title">
  <h2 id="manual-title" data-en="Select the text and copy it manually">请选中文字，手动复制</h2>
  <textarea id="manual-text" readonly aria-labelledby="manual-title"></textarea>
@@ -349,7 +495,7 @@ body .return-link{width:46px;height:46px;display:grid;place-items:center;positio
 <a href="#top" class="return-link" id="return-link" aria-label="返回顶部" data-label-en="Back to top" hidden><svg aria-hidden="true" class="" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a>
 <section class="section" id="method"><div class="wrap"><div class="section-head"><div><div class="kicker">01 / FIRST PRINCIPLES</div><h2>谈薪前，先看 <em>这五件事</em></h2></div><p>先看岗位预算，再看自己的筹码。下面五个问题，能帮你判断下一步该补什么。</p></div><div class="logic"><div class="logic-card"><span class="digit">01</span><h3>市场价格</h3><p>目标岗位在当前城市、行业和职级，真实支付空间有多大？</p></div><div class="logic-card"><span class="digit">02</span><h3>可验证成果</h3><p>有没有证据证明你创造了收入、效率、质量或风险价值？</p></div><div class="logic-card"><span class="digit">03</span><h3>稀缺匹配</h3><p>你解决的问题，有多少同等合格的人可以替代？</p></div><div class="logic-card"><span class="digit">04</span><h3>职责权限</h3><p>你能影响多大业务范围，真正拥有哪些资源和决策权？</p></div><div class="logic-card"><span class="digit">05</span><h3>谈判筹码</h3><p>你的替代选项、时机和谈判准备，是否支持目标薪酬？</p></div></div><p class="note">INTJ 在这里是一种内容导航标签，方便有相似职业困惑的人找到方法。人格类型不能决定能力、职业成就或收入，也不应成为招聘筛选依据。<a href="https://github.com/AIPMAndy/intj-high-salary-guide/blob/main/docs/sources.md" style="text-decoration:underline">研究与边界说明</a>。</p></div></section>
 <section class="section alt" id="route"><div class="wrap"><div class="section-head"><div><div class="kicker">02 / PICK YOUR PATH</div><h2>先定一条 <em>涨薪路线</em></h2></div><p>选一个近期目标，看看该找谁沟通、准备什么材料。</p></div><div class="route-tabs" role="tablist" aria-label="职业阶段"><button type="button" class="route-btn" data-route="jump" role="tab" aria-selected="true">跳槽涨薪</button><button type="button" class="route-btn" data-route="promote" role="tab" aria-selected="false">内部晋升</button><button type="button" class="route-btn" data-route="negotiate" role="tab" aria-selected="false">谈 Offer</button></div><div class="route-panel" id="route-panel" role="tabpanel" aria-live="polite"></div></div></section>
-<section class="section" id="chapters"><div class="wrap"><div class="section-head"><div><div class="kicker">03 / FIELD GUIDE</div><h2><em>10 章</em>职场拿高薪攻略</h2></div><p>每一章都写清楚：为什么做、怎么做、操作示例、容易踩的坑，以及最后必须交付什么。</p></div><div class="catalog-toolbar"><input class="search" id="chapter-search" type="search" autocomplete="off" aria-label="搜索攻略" placeholder="搜索：简历、晋升、面试、谈薪..."/><div class="filters" id="filters" role="group" aria-label="按主题筛选"></div></div><div class="chapter-list" id="chapter-list"></div><div class="empty" id="chapter-empty" role="status" hidden>没有找到匹配内容，换个关键词试试。<button id="clear-query" type="button" data-en="Clear search">清空搜索</button></div></div></section>
+<section class="section" id="chapters"><div class="wrap"><div class="section-head"><div><div class="kicker">03 / FIELD GUIDE</div><h2><em>10 章</em>职场拿高薪攻略</h2></div><p>每一章都写清楚：为什么做、怎么做、操作示例、容易踩的坑，以及最后必须交付什么。</p></div><div class="catalog-toolbar"><input class="search" id="chapter-search" type="search" autocomplete="off" aria-label="搜索攻略" placeholder="搜索：简历、晋升、面试、谈薪..."/><div class="filters" id="filters" role="group" aria-label="按主题筛选"></div></div><div class="chapter-list" id="chapter-list"><!-- chapter entries --></div><div class="empty" id="chapter-empty" role="status" hidden>没有找到匹配内容，换个关键词试试。<button id="clear-query" type="button" data-en="Clear search">清空搜索</button></div></div></section>
 <section class="section alt" id="plan"><div class="wrap"><div class="section-head"><div><div class="kicker">04 / ACTION PLAN</div><h2><em>7 天</em> 行动计划</h2></div><p>这份7天计划是执行建议，不承诺7天涨薪。勾选进度只存储在你当前设备的浏览器里。</p></div><div class="plan-grid" id="plan-list"></div><div class="progress-layout"><div><h3>你的7天执行进度</h3><p>真正的目标是留下可验证的产出，而不只是打卡。</p><div class="progress-track"><div class="progress-bar" id="progress-bar"></div></div></div><div><strong id="progress-percent">0%</strong> <span id="progress-label" style="font-size:12px;color:#c3ccd0">0 / 7 天</span></div></div><p class="note plan-actions"><button type="button" id="export-plan">导出我的7天记录（Markdown）</button> <a href="https://github.com/AIPMAndy/intj-high-salary-guide/blob/main/guides/30-day-plan.md" style="text-decoration:underline">进阶：30天行动计划</a></p></div></section>
 <section class="section" id="calculator"><div class="wrap"><div class="section-head"><div><div class="kicker">05 / OFFER MATH</div><h2>两份 Offer， <em>差多少钱？</em></h2></div><p>用税前年现金对比两个方案。基本工资、保证奖金和浮动奖金分开，不把未兑现股权当现金。</p></div><div class="tools"><div class="tool-card"><h3>A · 现有方案</h3><p>可用来填当前工作或者第一个Offer。下方预置的是演示数字，请替换。</p><div class="field-grid"><div class="field"><label for="a-month">税前月固定工资（元）</label><input id="a-month" type="number" min="0" max="10000000" step="100" value="20000"></div><div class="field"><label for="a-months">保证发薪月数</label><input id="a-months" type="number" min="0" max="24" step="1" value="13"></div><div class="field"><label for="a-fixed">额外保证奖金（元/年）</label><input id="a-fixed" type="number" min="0" max="100000000" step="100" value="0"></div><div class="field"><label for="a-var">预估浮动奖金（元/年）</label><input id="a-var" type="number" min="0" max="100000000" step="100" value="0"></div></div><div class="calc-line"><span>确定性年现金</span><strong id="a-guaranteed">—</strong></div><div class="calc-line"><span>加浮动奖金后（仅情景）</span><strong id="a-total">—</strong></div></div><div class="tool-card"><h3>B · 目标方案</h3><p>注意检查13薪是否有条件、签字费是否有返还条款、奖金是否真正保底。</p><div class="field-grid"><div class="field"><label for="b-month">税前月固定工资（元）</label><input id="b-month" type="number" min="0" max="10000000" step="100" value="24000"></div><div class="field"><label for="b-months">保证发薪月数</label><input id="b-months" type="number" min="0" max="24" step="1" value="12"></div><div class="field"><label for="b-fixed">额外保证奖金（元/年）</label><input id="b-fixed" type="number" min="0" max="100000000" step="100" value="0"></div><div class="field"><label for="b-var">预估浮动奖金（元/年）</label><input id="b-var" type="number" min="0" max="100000000" step="100" value="0"></div></div><div class="calc-line"><span>确定性年现金</span><strong id="b-guaranteed">—</strong></div><div class="calc-line"><span>加浮动奖金后（仅情景）</span><strong id="b-total">—</strong></div></div></div><div class="calc-summary" role="status" aria-live="polite"><small>B 比 A 的确定性年现金变化</small><strong id="offer-diff">—</strong><p id="offer-explain" role="status">不考虑个税、社保、公积金、股权归属、签字费、地域差异和通勤时间。结果仅是税前现金算术比较，不构成职业或财务建议。</p></div><p class="note">只有合同明确无条件发放的部分才应计入“保证”。浮动奖金按你填的金额试算，实际可能为零。工资与一次性奖金如有发放限制、扣回条件或发放跨年，应单列核查。<a href="https://github.com/AIPMAndy/intj-high-salary-guide/blob/main/docs/sources.md" style="text-decoration:underline">查看边界说明</a></p></div></section>
 <section class="section alt" id="toolkit"><div class="wrap"><div class="section-head"><div><div class="kicker">06 / COPY & USE</div><h2><em>6 份模板</em>，拿走就能用</h2></div><p>岗位定价、简历案例、晋升沟通、HR谈薪、Offer核对、每周成果。复制后填上真实数据。</p></div><div class="template-list" id="template-list"></div><p class="note">提示：这些话术是思路参考，请依照行业和关系实际调整，不要复制未经核验的薪资或客户成果。</p></div></section>
@@ -377,7 +523,7 @@ const tags=['全部','跳槽','晋升','谈薪','面试','管理'];
 function renderFilters(){const f=$('filters');f.replaceChildren();tags.forEach(t=>{const b=document.createElement('button');b.type='button';b.className='filter';b.textContent=t;b.setAttribute('aria-pressed',String(t===currentTag));b.addEventListener('click',()=>{currentTag=t;for(const item of f.children)item.setAttribute('aria-pressed',String(item===b));renderChapters();});f.append(b)});}
 function part(tag,className,value){const el=document.createElement(tag);if(className)el.className=className;el.textContent=value;return el;}
 function renderChapters(){const q=$('chapter-search').value.trim().toLowerCase();const matches=chapters.filter(c=>(currentTag==='全部'||c.tags.includes(currentTag))&&(`${c.title} ${window.guideTerm?.(c.title)||''} ${c.lead} ${c.actions.join(' ')} ${c.tags.join(' ')}`).toLowerCase().includes(q));const list=$('chapter-list');list.replaceChildren();matches.forEach(c=>{const d=document.createElement('details');d.className='chapter';d.id='chapter-'+c.id;const s=document.createElement('summary');s.append(part('span','chapter-id',c.id));const main=document.createElement('div');main.append(part('div','chapter-title',c.title),part('p','chapter-sub',c.lead));s.append(main,part('span','chapter-arrow','+'));d.append(s);const content=document.createElement('div');content.className='chapter-content';content.append(part('div','chapter-hint',c.stage+' · '+c.duration));content.append(part('h4','','照着这4步做'));const ol=document.createElement('ol');c.actions.forEach(a=>{const li=document.createElement('li');li.textContent=a;ol.append(li)});content.append(ol,part('h4','','具体示例'),part('div','example',c.example),part('h4','','别踩这个坑'),part('p','danger',c.pitfall),part('p','deliver','本章交付：'+c.deliverable));d.append(content);list.append(d)});$('chapter-empty').hidden=matches.length>0;}
-$('chapter-search').addEventListener('input',renderChapters);renderFilters();renderChapters();
+$('chapter-search').addEventListener('input',renderChapters);renderFilters();
 function openChapter(hash){
   if(!/^#chapter-(0[1-9]|10)$/.test(hash))return;
   if(currentTag!=='全部'||$('chapter-search').value){
@@ -491,11 +637,133 @@ function renderTemplates(){const node=$('template-list');node.replaceChildren();
       url.searchParams.set('lang',t('zh','en'));
       copy(url.href, ()=>t('已复制公开链接，不含个人记录','Public link copied. Your records stay private.'),by('public-link'));
     };
+    let refreshPractice;
+    // Drafts are never persisted. Only the public exercise and language may enter a link.
+    function mountPractice(config) {
+      const box=by('practice-note'), fields=[by('note-left'),by('note-right')];
+      const labels=fields.map(el=>by(el.id+'-label'));
+      const drafts=new Map(), question=by('note-question'), when=by('note-window');
+      const money=[];
+      const topic=()=>choices.length?choices[active].dataset.choice:Object.keys(config.cases)[0];
+      const referred=params.get('from')==='exercise';
+      const invalidTopic=pick!==null && !choices.some(item=>item.dataset.choice===pick);
+      const eventName='freekit:practice';
+      const source=referred&&!invalidTopic?'exercise':document.referrer?'referral':'direct';
+      function signal(action) {
+        window.dispatchEvent(new CustomEvent(eventName,{detail:{guide:config.site,action,source}}));
+      }
+      let current='',ready=false,numberError=null;
+      const complete=new Set();
+      const result=by('note-preview'), feedback=by('practice-feedback'), response=by('note-response');
+      const output=(a,b)=>{
+        return labels[0].textContent+'\n'+a+'\n\n'+labels[1].textContent+'\n'+b;
+      };
+      function draw(){
+        const values=fields.map((el,j)=>el.value.trim()||'〔'+labels[j].textContent+'〕');
+        result.textContent=output(...values);
+        result.lang=root.lang;
+        ready=!numberError&&fields.every(el=>el.value.trim());
+        by('note-state').textContent=ready?t('已填好','Ready'):t('预览','Preview');
+        if(ready&&box.open&&!complete.has(current)){
+          complete.add(current);signal('draft_ready');
+        }
+      }
+      function sync(){
+        const next=topic(), recipe=config.cases[next];
+        if(current!==next){
+          if(current)drafts.set(current,fields.map(el=>el.value));
+          current=next;
+          fields.forEach((el,j)=>{el.value=drafts.get(next)?.[j]||'';el.removeAttribute('aria-invalid');});
+        }
+        by('practice-label').textContent=t(config.mode==='compare'?'整理'+recipe[0][0]:'写一份'+recipe[0][0],recipe[0][1]+' · Draft your own');
+        by('practice-hint').textContent=t(...config.purpose);
+        by('note-title').textContent=t(...recipe[0]);
+        labels.forEach((el,j)=>el.textContent=t(...recipe[j+1]));
+        by('note-consult-title').textContent=t('需要反馈？了解','Explore ')+t(...config.service[0]);
+        by('note-scope').textContent=t(...config.service[1]);
+        feedback.textContent=response.textContent='';
+        if(referred){
+          const welcome=by('practice-arrival');
+          welcome.hidden=false;
+          welcome.textContent=invalidTopic?t('原主题已变更，已打开默认练习。可在上方重新选择。','That topic has changed. This is the default exercise. You can choose another one above.'):t('你收到的是空白练习。填入自己的内容，即可复制或下载。','You’ve opened a blank exercise. Add your own details to copy or save a draft.');
+        }
+        draw();
+      }
+
+      const service=by('note-service');
+      service.href='https://metaver.vip/services#'+config.target;
+      service.addEventListener('click',()=>signal('service_open'));
+      box.addEventListener('toggle',()=>{if(box.open)signal('exercise_open');});
+      fields.concat(money).forEach(el=>el.addEventListener('input',()=>{
+        if(fields.includes(el)&&el.value.trim())el.removeAttribute('aria-invalid');
+        feedback.textContent='';
+        draw();
+      }));
+      function validate(){
+        draw();
+        fields.forEach(el=>el.setAttribute('aria-invalid',String(!el.value.trim())));
+        const missing=fields.find(el=>!el.value.trim());
+        if(!ready){
+          feedback.textContent=numberError?result.textContent:t('请补齐两项内容后再带走成稿。','Fill in both fields before copying or saving.');
+          (numberError||missing).focus();
+        }
+        return ready;
+      }
+      async function take(id,value,message,action,area=feedback){
+        const button=by(id);
+        if(button.hasAttribute('aria-busy'))return;
+        area.textContent=t('正在复制…','Copying…');
+        await copy(value,()=>message,button);
+        if(by('manual').open){
+          area.textContent=t('自动复制未获允许，请在弹窗中手动复制。','Clipboard unavailable. Select and copy the text manually.');
+        }else{
+          area.textContent=message;signal(action);
+        }
+      }
+      by('note-copy').onclick=()=>{if(validate())take('note-copy',result.textContent,t('成稿已复制，可粘贴后再编辑。','Draft copied. You can edit it after pasting.'),'draft_copied');};
+      by('note-save').onclick=()=>{
+        if(!validate())return;
+        try{
+          const a=document.createElement('a');
+          a.href=URL.createObjectURL(new Blob([result.textContent+'\n'],{type:'text/plain;charset=utf-8'}));
+          a.download=config.site+'-'+current+'.txt';
+          document.body.append(a);a.click();a.remove();
+          setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+          feedback.textContent=t('已请求下载。若未保存，请复制成稿。','Download requested. You can copy the draft if it doesn’t save.');
+          signal('download_requested');
+        }catch{feedback.textContent=t('此处无法下载，请复制成稿。','Download unavailable. Copy the draft instead.');}
+      };
+      by('note-share').onclick=()=>{
+        const url=new URL(canonical);
+        if(choices.length)url.searchParams.set('topic',current);
+        url.searchParams.set('lang',t('zh','en'));
+        url.searchParams.set('from','exercise');url.hash='practice-note';
+        take('note-share',url.href,t('已复制空白练习链接，不含填写内容。','Blank exercise link copied. Your entries stay private.'),'blank_link_copied');
+      };
+      by('note-consult').addEventListener('toggle',e=>{if(e.target.open)signal('coaching_details');});
+      by('note-id').onclick=()=>take('note-id','AIPMAndy',t('已复制微信号 AIPMAndy。','Copied WeChat ID AIPMAndy.'),'wechat_copied',response);
+      [question,when].forEach(el=>el.addEventListener('input',()=>{el.removeAttribute('aria-invalid');response.textContent='';}));
+      by('note-pitch').onclick=()=>{
+        const empty=[question,when].find(el=>!el.value.trim());
+        if(empty){
+          response.textContent=empty===question?t('请写下想请教的具体问题。','Please add your question.'):t('请选择期望时间。','Choose a timeframe.');
+          empty.setAttribute('aria-invalid','true');empty.focus();return;
+        }
+        const pitch=t('Andy 你好，我想了解','Hi Andy, I’m interested in ')+t(...config.service[0])+t('。','. ')+
+          '\n'+question.value.trim()+'\n'+t('期望时间为','Preferred timing is ')+when.selectedOptions[0].textContent+
+          '\n'+t('请介绍服务方式、费用和可约时间。','Could you share the format, fee and availability?');
+        take('note-pitch',pitch,t('已复制，尚未发送。可自行粘贴到微信。','Copied, not sent. Paste into WeChat if you wish.'),'inquiry_copied',response);
+      };
+      if(location.hash==='#practice-note')box.open=true;
+      return sync;
+    }
+
     function choose(n) {
       active=(n + choices.length) % choices.length;
       choices.forEach((b,i) => b.setAttribute('aria-pressed', String(i===active)));
       all('#lead [data-panel]').forEach((p,i) => {p.hidden=i!==active;});
       update();
+      refreshPractice?.();
     }
     choices.forEach((b,i) => b.addEventListener('click', () => choose(i)));
     const change = node => node.dispatchEvent(new Event('change',{bubbles:true}));
@@ -795,7 +1063,7 @@ function renderTemplates(){const node=$('template-list');node.replaceChildren();
     window.guideTerm = s => english ? lookup(s) : s;
     function translateNode(node){
       const parent=node.parentElement;
-      if(!parent || parent.closest('script,style,textarea,svg,#lead,#mast,#support,#manual,.notice-pop,[data-en],[contenteditable]')) return;
+      if(!parent || parent.closest('script,style,textarea,svg,#lead,#mast,#support,#practice-note,#manual,.notice-pop,[data-en],[contenteditable]')) return;
       if(parent.closest('#jobRows td') && !parent.matches('option,button') && !parent.hasAttribute('colspan')) return;
       if(original.has(node)){
         const [zh,en]=original.get(node);
@@ -846,11 +1114,11 @@ function renderTemplates(){const node=$('template-list');node.replaceChildren();
         scope.querySelectorAll('a[href]').forEach(setReadingLink);
       }
       if(scope.nodeType===3) return translateNode(scope);
-      if(scope.nodeType!==1 || scope.matches('script,style,textarea,svg,#lead,#mast,#support,#manual,[data-en]'))return;
+      if(scope.nodeType!==1 || scope.matches('script,style,textarea,svg,#lead,#mast,#support,#practice-note,#manual,[data-en]'))return;
       const nodes=document.createTreeWalker(scope,NodeFilter.SHOW_TEXT);
       while(nodes.nextNode())translateNode(nodes.currentNode);
       for (const el of [scope,...scope.querySelectorAll('[placeholder],[aria-label]')]) {
-        if (el.closest('#lead,#mast,#support,#manual,[data-label-en]'))continue;
+        if (el.closest('#lead,#mast,#support,#practice-note,#manual,[data-label-en]'))continue;
         for(const attr of ['placeholder','aria-label']) {
           if (!el.hasAttribute(attr)) continue;
           const key='data-original-'+attr;
@@ -890,7 +1158,7 @@ function renderTemplates(){const node=$('template-list');node.replaceChildren();
       });
       by('en-hint').hidden=!english;
       if (choices.length) choose(active);
-      else update();
+      else { update(); refreshPractice(); }
       by('en-hint').textContent="Original Markdown files and downloads are in Chinese. Your progress stays in this browser.";
       localizeReader(document.body);
     }
@@ -904,6 +1172,69 @@ function renderTemplates(){const node=$('template-list');node.replaceChildren();
       }
       applyLanguage();
     };
+    refreshPractice=mountPractice({
+      "cases": {
+        "jump": [
+          [
+            "岗位定价笔记",
+            "Role pricing note"
+          ],
+          [
+            "同级岗位反复出现的要求",
+            "Recurring requirement for similar roles"
+          ],
+          [
+            "符合要求的项目证据",
+            "Relevant project evidence"
+          ]
+        ],
+        "promote": [
+          [
+            "晋升提案",
+            "Promotion proposal"
+          ],
+          [
+            "下一级的考核标准",
+            "Next-level expectation"
+          ],
+          [
+            "一项可核验的独立交付",
+            "Verifiable result I owned"
+          ]
+        ],
+        "negotiate": [
+          [
+            "薪酬核查单",
+            "Compensation checklist"
+          ],
+          [
+            "已确定的固定部分",
+            "Guaranteed cash terms"
+          ],
+          [
+            "仍需确认的奖金或其他条款",
+            "Bonus or other terms to confirm"
+          ]
+        ]
+      },
+      "site": "intj-high-salary-guide",
+      "purpose": [
+        "把岗位要求和具体证据放在一起",
+        "Match your evidence to the role"
+      ],
+      "service": [
+        [
+          "求职陪跑",
+          "Job search coaching"
+        ],
+        [
+          "需要他人反馈？可了解如何梳理目标岗位、项目经历和面试表达。",
+          "Get feedback on role fit, project evidence and interview answers."
+        ]
+      ],
+      "target": "career",
+      "mode": "record"
+    });
     applyLanguage();
   };
   if (document.readyState==='loading') document.addEventListener('DOMContentLoaded',init,{once:true});
