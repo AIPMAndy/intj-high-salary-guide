@@ -17,8 +17,8 @@
 
 ## 主要页面
 
-- [INTJ 职场拿高薪的保姆级攻略 | AI 酋长 Andy](https://aipmandy.github.io/intj-high-salary-guide/)
-- [INTJ 职场拿高薪的保姆级攻略 | AI 酋长 Andy](https://aipmandy.github.io/intj-high-salary-guide/site/template.html)
+- [INTJ 职场拿高薪的保姆级攻略 | AI酋长Andy](https://aipmandy.github.io/intj-high-salary-guide/)
+- [INTJ 职场拿高薪的保姆级攻略 | AI酋长Andy](https://aipmandy.github.io/intj-high-salary-guide/site/template.html)
 
 ## 内容目录
 
