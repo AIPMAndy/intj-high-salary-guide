@@ -9,6 +9,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT / 'site' / 'template.html'
 OUTPUT = ROOT / 'index.html'
 
+PV = '<script data-aw="pv-v1">\n(() => {\n if (location.origin!==\'https://aipmandy.github.io\' || top!==self || window.__awVisible || navigator.doNotTrack===\'1\' || navigator.globalPrivacyControl || navigator.webdriver) return;\n const path=\'/intj-high-salary-guide/\';\n if (path===\'/\' ? ![\'/\',\'/index.html\'].includes(location.pathname) : !location.pathname.startsWith(path)) return;\n window.__awVisible=true;\n let sent=false;\n function show(){\n  if(sent || document.visibilityState!==\'visible\' || document.prerendering)return;\n  requestAnimationFrame(()=>requestAnimationFrame(()=>{\n   if(sent || document.visibilityState!==\'visible\' || document.prerendering)return;\n   sent=true;\n   document.removeEventListener(\'visibilitychange\',show);\n   fetch(\'https://metaver.vip/api/analytics/collect\',{method:\'POST\',credentials:\'omit\',referrerPolicy:\'no-referrer\',keepalive:true,body:JSON.stringify({type:\'PAGE_VIEW\',path,target:\'pages:visible-v1\'})}).catch(()=>{});\n  }));\n }\n document.addEventListener(\'visibilitychange\',show);\n show();\n})();\n</script>'
+
 def chapter_html(c):
     """Give the historical chapter links real targets even before scripts run."""
     steps = ''.join('<li>' + escape(text) + '</li>' for text in c['actions'])
@@ -37,7 +39,7 @@ def generate():
         # Prevent accidentally forming a closing script tag in embedded JSON.
         encoded = json.dumps(content, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
         text = text.replace(f'__{kind.upper()}_JSON__', encoded)
-    return text
+    return text.replace('</body>', PV + '\n</body>', 1)
 
 def main():
     output = generate()
